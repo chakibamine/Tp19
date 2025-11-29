@@ -1,0 +1,7 @@
+/home/med-chakib/IdeaProjects/tp19/service-voiture/src/main/java/com/example/servicevoiture/ServiceVoitureApplication.java
+/home/med-chakib/IdeaProjects/tp19/service-voiture/src/main/java/com/example/servicevoiture/entities/Client.java
+/home/med-chakib/IdeaProjects/tp19/service-voiture/src/main/java/com/example/servicevoiture/entities/Voiture.java
+/home/med-chakib/IdeaProjects/tp19/service-voiture/src/main/java/com/example/servicevoiture/repositories/VoitureRepository.java
+/home/med-chakib/IdeaProjects/tp19/service-voiture/src/main/java/com/example/servicevoiture/services/ClientService.java
+/home/med-chakib/IdeaProjects/tp19/service-voiture/src/main/java/com/example/servicevoiture/services/VoitureService.java
+/home/med-chakib/IdeaProjects/tp19/service-voiture/src/main/java/com/example/servicevoiture/web/VoitureController.java
